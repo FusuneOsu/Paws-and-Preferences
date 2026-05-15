@@ -7,23 +7,9 @@
 
 ## Setup & Deployment
 
-### 1. Install Dependencies
-```bash
-npm install
-```
+### Option A: Using Git Integration (Easiest & Recommended)
+**Best for automatic deployments**
 
-### 2. Deploy to Cloudflare Pages
-
-#### Option A: Using Wrangler CLI (Recommended)
-```bash
-# Login to Cloudflare
-npx wrangler login
-
-# Deploy the project
-npm run deploy
-```
-
-#### Option B: Using Git Integration (Easiest)
 1. Push your repository to GitHub/GitLab
 2. Go to [Cloudflare Pages Dashboard](https://pages.cloudflare.com)
 3. Click "Create a project" → "Connect to Git"
@@ -34,10 +20,16 @@ npm run deploy
    - **Build output directory**: . (current directory)
 6. Click "Save and Deploy"
 
-#### Option C: Direct Upload
+### Option B: Direct Upload with Wrangler
 ```bash
-# Using Wrangler to upload from current directory
-npx wrangler pages deploy .
+# Install Wrangler (if not already installed)
+npm install -g wrangler
+
+# Login to Cloudflare
+wrangler login
+
+# Deploy the project directly
+wrangler pages deploy .
 ```
 
 ## File Structure
